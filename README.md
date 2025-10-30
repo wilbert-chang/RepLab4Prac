@@ -1,2 +1,2 @@
 # RepLab4Prac
-lab4 repo practice
+modify readme for lab4 repo practice
